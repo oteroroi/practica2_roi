@@ -51,38 +51,33 @@
     .card-kicker { color: var(--muted); font-size: 10px; margin-top: 4px; }
     .sensor-tag { border: 1px solid rgba(84,214,223,.18); color: var(--cyan); background: rgba(84,214,223,.07); border-radius: 7px; padding: 6px 8px; font-size: 10px; font-weight: 650; white-space: nowrap; }
     .temperature-card { min-height: 294px; position: relative; overflow: hidden; }
-    .temperature-card::after { content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%; right: 12%; top: 14%; background: rgba(84,214,223,.035); filter: blur(1px); pointer-events: none; }
     .temp-body { padding: 17px 24px 23px; position: relative; z-index: 1; }
     .reading-layout { display: flex; align-items: center; gap: clamp(22px,6vw,65px); min-height: 158px; }
-    .reading-copy { min-width: 0; }
     .temp-reading { display: flex; align-items: baseline; gap: 7px; margin: 4px 0 14px; }
     .temp-number { font-size: clamp(65px,10vw,94px); font-weight: 650; line-height: .96; letter-spacing: -.08em; font-variant-numeric: tabular-nums; }
     .temp-unit { font-size: 25px; font-weight: 450; color: #aab9cf; }
     .temp-foot { display: flex; gap: 20px; flex-wrap: wrap; color: var(--muted); font-size: 11px; }
     .temp-foot strong { color: #d7e3f5; font-weight: 650; margin-left: 4px; }
-    /* Termómetro clásico: el nivel rojo se sincroniza con la lectura del sensor. */
     .mercury-thermometer { position: relative; width: 58px; height: 150px; flex: 0 0 58px; margin: 0 4px 2px 8px; }
-    .thermometer-scale { position: absolute; left: 0; top: 7px; bottom: 31px; width: 13px; display: flex; flex-direction: column; justify-content: space-between; color: #8292aa; font-size: 8px; line-height: 1; text-align: right; }
+    .thermometer-scale { position: absolute; left: 0; top: 7px; bottom: 31px; width: 13px; display: flex; flex-direction: column; justify-content: space-between; color: #8292aa; font-size: 8px; text-align: right; }
     .thermometer-scale span { position: relative; }
     .thermometer-scale span::after { content: ""; position: absolute; width: 5px; height: 1px; background: #8493a8; right: -8px; top: 3px; }
-    .thermometer-tube { position: absolute; left: 25px; top: 4px; width: 18px; height: 111px; overflow: hidden; border: 2px solid rgba(218,231,247,.72); border-bottom: 0; border-radius: 99px 99px 7px 7px; background: linear-gradient(90deg, rgba(255,255,255,.13), rgba(255,255,255,.035) 45%, rgba(255,255,255,.12)); box-shadow: inset 2px 0 5px rgba(255,255,255,.08), 0 0 12px rgba(255,255,255,.04); }
+    .thermometer-tube { position: absolute; left: 25px; top: 4px; width: 18px; height: 111px; overflow: hidden; border: 2px solid rgba(218,231,247,.72); border-bottom: 0; border-radius: 99px 99px 7px 7px; background: linear-gradient(90deg,rgba(255,255,255,.13),rgba(255,255,255,.035) 45%,rgba(255,255,255,.12)); }
     .mercury { position: absolute; left: 4px; right: 4px; bottom: 0; height: 50%; min-height: 4px; border-radius: 99px 99px 2px 2px; background: linear-gradient(90deg,#c7273a,#ff4b57 45%,#ff9290); box-shadow: 0 0 10px rgba(255,65,82,.35); transition: height .35s ease; }
-    .thermometer-stem { position: absolute; left: 32px; bottom: 29px; width: 4px; height: 87px; border-radius: 99px; background: #ef414f; box-shadow: 0 0 7px rgba(255,65,82,.32); }
-    .thermometer-bulb { position: absolute; width: 34px; height: 34px; left: 17px; bottom: 5px; border: 2px solid rgba(218,231,247,.78); border-radius: 50%; background: radial-gradient(circle at 35% 28%, #ff8a86 0, #f33d4b 38%, #c92339 78%); box-shadow: inset 2px 2px 5px rgba(255,255,255,.22), 0 0 14px rgba(255,65,82,.2); }
-    .thermometer-bulb::after { content: ""; position: absolute; width: 9px; height: 6px; border-radius: 50%; background: rgba(255,255,255,.5); left: 6px; top: 5px; transform: rotate(-35deg); }
+    .thermometer-bulb { position: absolute; width: 34px; height: 34px; left: 17px; bottom: 5px; border: 2px solid rgba(218,231,247,.78); border-radius: 50%; background: radial-gradient(circle at 35% 28%,#ff8a86 0,#f33d4b 38%,#c92339 78%); }
     .thermometer-caption { position: absolute; bottom: -1px; width: 100%; color: var(--muted); font-size: 8px; text-align: center; }
     .gauge { height: 7px; border-radius: 99px; background: linear-gradient(90deg,#54d6df 0%,#59dfab 38%,#ffbf69 70%,#ff737d 100%); margin-top: 20px; position: relative; }
-    .gauge-marker { position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; transform: translate(-50%,-50%); border: 3px solid #e8f4ff; border-radius: 50%; background: #122139; box-shadow: 0 0 8px rgba(0,0,0,.4); }
+    .gauge-marker { position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; transform: translate(-50%,-50%); border: 3px solid #e8f4ff; border-radius: 50%; background: #122139; }
     .gauge-labels { display: flex; justify-content: space-between; color: #73839c; font-size: 9px; margin-top: 9px; }
     .stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
     .stat-card { padding: 15px 16px; min-height: 90px; }
     .stat-label { color: var(--muted); font-size: 10px; display: flex; align-items: center; gap: 7px; }
-    .stat-icon { color: var(--cyan); font-size: 13px; }
-    .stat-value { font-size: 21px; font-weight: 700; margin-top: 9px; font-variant-numeric: tabular-nums; }
-    .stat-value small { color: var(--muted); font-size: 11px; font-weight: 500; }
+    .stat-icon { color: var(--cyan); }
+    .stat-value { font-size: 21px; font-weight: 700; margin-top: 9px; }
+    .stat-value small { color: var(--muted); font-size: 11px; }
     .chart-card { min-height: 255px; }
     .chart-legend { color: var(--muted); font-size: 10px; display: inline-flex; align-items: center; gap: 6px; }
-    .legend-line { width: 16px; height: 2px; background: var(--cyan); border-radius: 2px; }
+    .legend-line { width: 16px; height: 2px; background: var(--cyan); }
     .chart-wrap { height: 185px; padding: 13px 18px 15px; }
     canvas { width: 100%; height: 100%; display: block; }
     .control-card { padding-bottom: 19px; }
@@ -91,212 +86,166 @@
     .control-block + .control-block { border-top: 1px solid var(--line); padding-top: 17px; }
     .control-label-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 11px; }
     .control-label { font-size: 11px; color: #cad7e9; font-weight: 650; }
-    .range-value { color: var(--cyan); font-size: 11px; font-weight: 750; font-variant-numeric: tabular-nums; }
-    input[type="range"] { width: 100%; accent-color: var(--cyan); cursor: pointer; }
-    .range-ends { display: flex; justify-content: space-between; color: #71819a; font-size: 9px; margin-top: 5px; }
+    .range-value { color: var(--cyan); font-size: 11px; font-weight: 750; }
+
+    /* Regulador circular de temperatura */
+    .wheel-wrap { display: grid; justify-items: center; gap: 8px; padding: 2px 0 7px; }
+    .temperature-wheel { position: relative; width: 150px; height: 150px; border-radius: 50%; cursor: grab; touch-action: none; user-select: none; background: radial-gradient(circle at center,#15243a 0 49%,transparent 50%), conic-gradient(from -140deg,#54d6df 0deg,#59dfab 90deg,#ffbf69 180deg,#ff737d 280deg,rgba(255,255,255,.08) 280deg 360deg); border: 2px solid rgba(165,190,225,.18); box-shadow: inset 0 0 22px rgba(0,0,0,.38),0 12px 30px rgba(0,0,0,.22); }
+    .temperature-wheel:active { cursor: grabbing; }
+    .temperature-wheel::before { content:""; position:absolute; inset:10px; border-radius:50%; background: radial-gradient(circle at 36% 30%,#1d3150,#0d1829 68%); border:1px solid rgba(165,190,225,.14); box-shadow:inset 4px 5px 12px rgba(255,255,255,.035),inset -5px -7px 13px rgba(0,0,0,.25); }
+    .wheel-ticks { position:absolute; inset:0; border-radius:50%; }
+    .wheel-tick { position:absolute; left:50%; top:50%; width:2px; height:7px; background:rgba(220,236,255,.55); transform-origin:center 65px; }
+    .wheel-indicator { position:absolute; left:50%; top:50%; width:4px; height:59px; transform-origin:50% 50%; transform:translate(-50%,-100%) rotate(0deg); border-radius:99px; z-index:3; }
+    .wheel-indicator::before { content:""; position:absolute; left:-3px; top:-1px; width:10px; height:10px; border-radius:50%; background:#eef4ff; box-shadow:0 0 10px rgba(84,214,223,.65); }
+    .wheel-indicator::after { content:""; position:absolute; left:0; bottom:0; width:4px; height:48px; border-radius:99px; background:linear-gradient(#eef4ff,var(--cyan)); box-shadow:0 0 8px rgba(84,214,223,.35); }
+    .wheel-center { position:absolute; inset:50%; width:54px; height:54px; transform:translate(-50%,-50%); z-index:4; border-radius:50%; display:grid; place-items:center; background:linear-gradient(145deg,#1a2a43,#0b1424); border:1px solid rgba(165,190,225,.16); box-shadow:0 5px 16px rgba(0,0,0,.35); }
+    .wheel-center span { color:#dfeaff; font-size:11px; font-weight:750; }
+    .wheel-labels { width:150px; display:flex; justify-content:space-between; color:#71819a; font-size:9px; }
+
     .threshold-control { display: flex; align-items: center; gap: 8px; }
     input[type="number"] { width: 82px; padding: 8px 9px; border: 1px solid rgba(165,190,225,.17); border-radius: 8px; background: #0c1627; color: var(--text); outline: none; font-size: 12px; }
-    input[type="number"]:focus { border-color: rgba(84,214,223,.6); }
     .unit-hint { color: var(--muted); font-size: 10px; }
-    .cooling-row { display: flex; justify-content: space-between; align-items: center; padding: 13px 14px; background: rgba(7,15,28,.42); border: 1px solid var(--line); border-radius: 11px; }
-    .cooling-info { display: flex; gap: 10px; align-items: center; }
-    .fan-icon { width: 33px; height: 33px; border-radius: 10px; display: grid; place-items: center; color: #72829a; background: rgba(145,161,187,.1); font-size: 17px; }
-    .cooling-on .fan-icon { color: var(--cyan); background: rgba(84,214,223,.12); animation: spin 2.4s linear infinite; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    .cooling-title { font-size: 11px; font-weight: 700; }
-    .cooling-sub { color: var(--muted); font-size: 9px; margin-top: 4px; }
-    .status { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; }
-    .status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #76859b; }
-    .cooling-on .status { color: var(--cyan); }
-    .cooling-on .status::before { background: var(--cyan); box-shadow: 0 0 8px rgba(84,214,223,.7); }
-    .flow-card { padding-bottom: 18px; }
-    .flow-card .card-head { padding-bottom: 15px; }
-    .flow { display: grid; grid-template-columns: 1fr 18px 1fr 18px 1fr; align-items: center; gap: 3px; padding: 0 15px; }
-    .flow-node { text-align: center; min-width: 0; }
-    .flow-icon { height: 37px; width: 37px; margin: auto auto 7px; display: grid; place-items: center; border-radius: 11px; color: var(--cyan); background: rgba(84,214,223,.09); font-size: 16px; }
-    .flow-name { font-size: 9px; font-weight: 700; white-space: nowrap; }
-    .flow-desc { color: var(--muted); font-size: 8px; margin-top: 4px; }
-    .flow-arrow { color: #677891; text-align: center; font-size: 13px; margin-top: -15px; }
-    .explanation { margin-top: 18px; padding: 19px 21px; display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: start; }
-    .explain-mark { width: 35px; height: 35px; border-radius: 11px; display: grid; place-items: center; color: var(--blue); background: rgba(112,167,255,.1); font-weight: 800; }
-    .explanation h2 { font-size: 12px; margin: 2px 0 7px; }
-    .explanation p { color: var(--muted); font-size: 11px; line-height: 1.65; margin: 0; }
-    .footer { color: #64748b; font-size: 10px; text-align: center; margin-top: 22px; }
-    @media (max-width: 800px) { .dashboard { grid-template-columns: 1fr; } .right-stack { grid-template-columns: 1fr 1fr; align-items: start; } .control-card { grid-row: span 2; } }
-    @media (max-width: 560px) { .shell { padding: 20px 15px 35px; } .topbar { margin-bottom: 24px; } .right-stack { grid-template-columns: 1fr; } .control-card { grid-row: auto; } .stats { gap: 8px; } .stat-card { padding: 13px 10px; } .stat-label { font-size: 9px; } .stat-value { font-size: 18px; } .temp-body { padding-inline: 17px; } .reading-layout { gap: 18px; } .temp-foot { gap: 9px 14px; } .mercury-thermometer { transform: scale(.9); transform-origin: center; margin-left: 0; } }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+    .cooling-row { display:flex; justify-content:space-between; align-items:center; padding:13px 14px; background:rgba(7,15,28,.42); border:1px solid var(--line); border-radius:11px; }
+    .cooling-info { display:flex; gap:10px; align-items:center; }
+    .fan-icon { width:33px; height:33px; border-radius:10px; display:grid; place-items:center; color:#72829a; background:rgba(145,161,187,.1); font-size:17px; }
+    .cooling-on .fan-icon { color:var(--cyan); background:rgba(84,214,223,.12); animation:spin 2.4s linear infinite; }
+    @keyframes spin { to { transform:rotate(360deg); } }
+    .cooling-title { font-size:11px; font-weight:700; }
+    .cooling-sub { color:var(--muted); font-size:9px; margin-top:4px; }
+    .status { color:var(--muted); font-size:9px; font-weight:700; }
+    .cooling-on .status { color:var(--cyan); }
+    .flow-card { padding-bottom:18px; }
+    .flow-card .card-head { padding-bottom:15px; }
+    .flow { display:grid; grid-template-columns:1fr 18px 1fr 18px 1fr; align-items:center; gap:3px; padding:0 15px; }
+    .flow-node { text-align:center; }
+    .flow-icon { height:37px; width:37px; margin:auto auto 7px; display:grid; place-items:center; border-radius:11px; color:var(--cyan); background:rgba(84,214,223,.09); }
+    .flow-name { font-size:9px; font-weight:700; }
+    .flow-desc { color:var(--muted); font-size:8px; margin-top:4px; }
+    .flow-arrow { color:#677891; text-align:center; }
+    .explanation { margin-top:18px; padding:19px 21px; display:grid; grid-template-columns:auto 1fr; gap:14px; }
+    .explain-mark { width:35px; height:35px; border-radius:11px; display:grid; place-items:center; color:var(--blue); background:rgba(112,167,255,.1); }
+    .explanation h2 { font-size:12px; margin:2px 0 7px; }
+    .explanation p { color:var(--muted); font-size:11px; line-height:1.65; margin:0; }
+    .footer { color:#64748b; font-size:10px; text-align:center; margin-top:22px; }
+    @media (max-width:800px) { .dashboard { grid-template-columns:1fr; } .right-stack { grid-template-columns:1fr 1fr; } }
+    @media (max-width:560px) { .shell { padding:20px 15px 35px; } .right-stack { grid-template-columns:1fr; } .stats { gap:8px; } .stat-card { padding:13px 10px; } .temp-body { padding-inline:17px; } }
   </style>
 </head>
 <body>
   <main class="shell">
-    <header class="topbar">
-      <div class="brand"><div class="brand-mark" aria-hidden="true">♨</div><div><div class="brand-name">TERMOLAB</div><div class="brand-sub">Sistema de monitorización térmica</div></div></div>
-      <div class="live-pill"><span class="live-dot"></span> Simulación en vivo</div>
-    </header>
+    <header class="topbar"><div class="brand"><div class="brand-mark">♨</div><div><div class="brand-name">TERMOLAB</div><div class="brand-sub">Sistema de monitorización térmica</div></div></div><div class="live-pill"><span class="live-dot"></span> Simulación en vivo</div></header>
     <section class="intro"><p class="eyebrow">Gemelo digital · Control ambiental</p><h1>Temperatura bajo control.</h1><p>Observa cómo un sensor virtual y un sistema automático mantienen el entorno en su rango ideal.</p></section>
     <section id="alertBanner" class="alert-banner" role="status" aria-live="polite"><div class="alert-icon" id="alertIcon">✓</div><div class="alert-copy"><strong id="alertTitle">Todo en orden</strong><span id="alertMessage">La temperatura se encuentra dentro del rango configurado.</span></div></section>
-    <section class="dashboard" aria-label="Panel de monitorización">
+    <section class="dashboard">
       <div class="left-stack">
-        <article class="card temperature-card">
-          <div class="card-head"><div><div class="card-title">Temperatura actual</div><div class="card-kicker">Lectura del sensor simulado · actualización continua</div></div><span class="sensor-tag">SENSOR T-01</span></div>
-          <div class="temp-body">
-            <div class="reading-layout">
-              <div class="mercury-thermometer" role="img" aria-label="Termómetro de mercurio; nivel sincronizado con la temperatura actual">
-                <div class="thermometer-scale" aria-hidden="true"><span>45°</span><span>30°</span><span>10°</span></div>
-                <div class="thermometer-tube"><div class="mercury" id="mercuryLevel"></div></div>
-                <div class="thermometer-stem" aria-hidden="true"></div><div class="thermometer-bulb" aria-hidden="true"></div>
-                <div class="thermometer-caption">°C</div>
-              </div>
-              <div class="reading-copy">
-                <div class="temp-reading"><span class="temp-number" id="temperature" aria-live="polite">30.2</span><span class="temp-unit">°C</span></div>
-                <div class="temp-foot"><span>Umbral configurado<strong id="thresholdSummary">28.5 °C</strong></span><span>Ambiente<strong>22.0 °C</strong></span><span>Última lectura<strong id="lastUpdate">--:--:--</strong></span></div>
-              </div>
-            </div>
-            <div class="gauge" aria-label="Indicador visual de temperatura"><span class="gauge-marker" id="gaugeMarker"></span></div>
-            <div class="gauge-labels"><span>10 °C</span><span>Rango de operación</span><span>45 °C</span></div>
-          </div>
+        <article class="card temperature-card"><div class="card-head"><div><div class="card-title">Temperatura actual</div><div class="card-kicker">Lectura del sensor simulado · actualización continua</div></div><span class="sensor-tag">SENSOR T-01</span></div>
+          <div class="temp-body"><div class="reading-layout">
+            <div class="mercury-thermometer" aria-label="Termómetro de mercurio"><div class="thermometer-scale"><span>45°</span><span>30°</span><span>10°</span></div><div class="thermometer-tube"><div class="mercury" id="mercuryLevel"></div></div><div class="thermometer-bulb"></div><div class="thermometer-caption">°C</div></div>
+            <div><div class="temp-reading"><span class="temp-number" id="temperature">30.2</span><span class="temp-unit">°C</span></div><div class="temp-foot"><span>Umbral configurado<strong id="thresholdSummary">28.5 °C</strong></span><span>Ambiente<strong>22.0 °C</strong></span><span>Última lectura<strong id="lastUpdate">--:--:--</strong></span></div></div>
+          </div><div class="gauge"><span class="gauge-marker" id="gaugeMarker"></span></div><div class="gauge-labels"><span>10 °C</span><span>Rango de operación</span><span>45 °C</span></div></div>
         </article>
-        <div class="stats">
-          <article class="card stat-card"><div class="stat-label"><span class="stat-icon">↗</span> Máxima registrada</div><div class="stat-value"><span id="maxTemp">30.2</span><small> °C</small></div></article>
-          <article class="card stat-card"><div class="stat-label"><span class="stat-icon">↘</span> Mínima registrada</div><div class="stat-value"><span id="minTemp">30.2</span><small> °C</small></div></article>
-          <article class="card stat-card"><div class="stat-label"><span class="stat-icon">◷</span> Tiempo activo</div><div class="stat-value"><span id="uptime">00:00</span></div></article>
-        </div>
-        <article class="card chart-card"><div class="card-head"><div><div class="card-title">Historial de temperatura</div><div class="card-kicker">Evolución reciente de las lecturas</div></div><div class="chart-legend"><span class="legend-line"></span> Temperatura</div></div><div class="chart-wrap"><canvas id="temperatureChart" role="img" aria-label="Gráfico del historial de temperatura y umbral"></canvas></div></article>
+        <div class="stats"><article class="card stat-card"><div class="stat-label"><span class="stat-icon">↗</span> Máxima registrada</div><div class="stat-value"><span id="maxTemp">30.2</span><small> °C</small></div></article><article class="card stat-card"><div class="stat-label"><span class="stat-icon">↘</span> Mínima registrada</div><div class="stat-value"><span id="minTemp">30.2</span><small> °C</small></div></article><article class="card stat-card"><div class="stat-label"><span class="stat-icon">◷</span> Tiempo activo</div><div class="stat-value"><span id="uptime">00:00</span></div></article></div>
+        <article class="card chart-card"><div class="card-head"><div><div class="card-title">Historial de temperatura</div><div class="card-kicker">Evolución reciente de las lecturas</div></div><div class="chart-legend"><span class="legend-line"></span> Temperatura</div></div><div class="chart-wrap"><canvas id="temperatureChart"></canvas></div></article>
       </div>
       <div class="right-stack">
-        <article class="card control-card">
-          <div class="card-head"><div><div class="card-title">Controles del sistema</div><div class="card-kicker">Ajusta los parámetros de simulación</div></div></div>
-          <div class="control-block"><div class="control-label-row"><label class="control-label" for="manualTemp">Temperatura manual</label><span class="range-value"><span id="manualValue">30.2</span> °C</span></div><input id="manualTemp" type="range" min="10" max="45" step="0.1" value="30.2" aria-label="Modificar temperatura manualmente"><div class="range-ends"><span>10 °C</span><span>45 °C</span></div></div>
-          <div class="control-block"><div class="control-label-row"><label class="control-label" for="thresholdInput">Umbral de activación</label><div class="threshold-control"><input id="thresholdInput" type="number" min="18" max="40" step="0.5" value="28.5" aria-label="Umbral de activación en grados Celsius"><span class="unit-hint">°C</span></div></div><div class="unit-hint">La refrigeración se activa al superar este valor.</div></div>
-          <div class="control-block" style="padding-bottom:0"><div class="cooling-row" id="coolingRow"><div class="cooling-info"><div class="fan-icon" aria-hidden="true">✣</div><div><div class="cooling-title">Refrigeración automática</div><div class="cooling-sub" id="coolingDescription">En espera · sistema preparado</div></div></div><span class="status" id="coolingStatus">En espera</span></div></div>
+        <article class="card control-card"><div class="card-head"><div><div class="card-title">Controles del sistema</div><div class="card-kicker">Ajusta los parámetros de simulación</div></div></div>
+          <div class="control-block"><div class="control-label-row"><label class="control-label" id="manualTempLabel">Temperatura manual</label><span class="range-value"><span id="manualValue">30.2</span> °C</span></div>
+            <div class="wheel-wrap"><div class="temperature-wheel" id="temperatureWheel" role="slider" tabindex="0" aria-labelledby="manualTempLabel" aria-valuemin="10" aria-valuemax="45" aria-valuenow="30.2"><div class="wheel-ticks" id="wheelTicks"></div><div class="wheel-indicator" id="wheelIndicator"></div><div class="wheel-center"><span id="wheelValue">30.2°</span></div></div><div class="wheel-labels"><span>10 °C</span><span>45 °C</span></div></div>
+          </div>
+          <div class="control-block"><div class="control-label-row"><label class="control-label" for="thresholdInput">Umbral de activación</label><div class="threshold-control"><input id="thresholdInput" type="number" min="18" max="40" step="0.5" value="28.5"><span class="unit-hint">°C</span></div></div><div class="unit-hint">La refrigeración se activa al superar este valor.</div></div>
+          <div class="control-block" style="padding-bottom:0"><div class="cooling-row" id="coolingRow"><div class="cooling-info"><div class="fan-icon">✣</div><div><div class="cooling-title">Refrigeración automática</div><div class="cooling-sub" id="coolingDescription">En espera · sistema preparado</div></div></div><span class="status" id="coolingStatus">En espera</span></div></div>
         </article>
-        <article class="card flow-card"><div class="card-head"><div><div class="card-title">Flujo de comunicación</div><div class="card-kicker">Del entorno físico a la acción virtual</div></div></div><div class="flow" aria-label="Sensor, panel digital y actuador"><div class="flow-node"><div class="flow-icon">♨</div><div class="flow-name">Sensor</div><div class="flow-desc">Mide el entorno</div></div><div class="flow-arrow" aria-hidden="true">›</div><div class="flow-node"><div class="flow-icon">▤</div><div class="flow-name">Panel digital</div><div class="flow-desc">Procesa y alerta</div></div><div class="flow-arrow" aria-hidden="true">›</div><div class="flow-node"><div class="flow-icon">✣</div><div class="flow-name">Actuador</div><div class="flow-desc">Enfría el espacio</div></div></div></article>
+        <article class="card flow-card"><div class="card-head"><div><div class="card-title">Flujo de comunicación</div><div class="card-kicker">Del entorno físico a la acción virtual</div></div></div><div class="flow"><div class="flow-node"><div class="flow-icon">♨</div><div class="flow-name">Sensor</div><div class="flow-desc">Mide el entorno</div></div><div class="flow-arrow">›</div><div class="flow-node"><div class="flow-icon">▤</div><div class="flow-name">Panel digital</div><div class="flow-desc">Procesa y alerta</div></div><div class="flow-arrow">›</div><div class="flow-node"><div class="flow-icon">✣</div><div class="flow-name">Actuador</div><div class="flow-desc">Enfría el espacio</div></div></div></article>
       </div>
     </section>
-    <section class="card explanation"><div class="explain-mark" aria-hidden="true">↔</div><div><h2>¿Cómo se comunican el mundo físico y el virtual?</h2><p>En una instalación real, un sensor físico mide la temperatura y convierte esa magnitud en una señal digital. La lectura viaja al sistema de control, que la compara con el umbral configurado y activa el actuador si es necesario. Este panel reproduce ese proceso de forma educativa.</p></div></section>
+    <section class="card explanation"><div class="explain-mark">↔</div><div><h2>¿Cómo se comunican el mundo físico y el virtual?</h2><p>En una instalación real, un sensor físico mide la temperatura y convierte esa magnitud en una señal digital. La lectura viaja al sistema de control, que la compara con el umbral configurado y activa el actuador si es necesario.</p></div></section>
     <footer class="footer">TermoLab · Simulación educativa · Los datos se generan localmente en tu navegador</footer>
   </main>
   <script>
     (() => {
-      const $ = (id) => document.getElementById(id);
-      const tempEl = $('temperature');
-      const manual = $('manualTemp');
+      const $ = id => document.getElementById(id);
+      const wheel = $('temperatureWheel');
       const thresholdInput = $('thresholdInput');
       const canvas = $('temperatureChart');
       const ctx = canvas.getContext('2d');
-      const history = [];
-      const MAX_POINTS = 36;
-      const AMBIENT = 22;
-      let temperature = 30.2;
-      let threshold = 28.5;
-      let maximum = temperature;
-      let minimum = temperature;
-      const startedAt = Date.now();
-      let lastTick = Date.now();
-      let sensorModeUntil = 0;
+      const history = []; const MAX_POINTS = 36; const AMBIENT = 22;
+      let temperature = 30.2, threshold = 28.5, maximum = temperature, minimum = temperature;
+      const startedAt = Date.now(); let lastTick = Date.now(), sensorModeUntil = 0, dragging = false;
 
-      function format(value) { return Number(value).toFixed(1); }
-      function timeString(date = new Date()) { return date.toLocaleTimeString('es-ES', { hour12: false }); }
+      function format(v) { return Number(v).toFixed(1); }
+      function timeString() { return new Date().toLocaleTimeString('es-ES', { hour12:false }); }
+
+      for (let i = 0; i < 29; i++) {
+        const tick = document.createElement('span'); tick.className = 'wheel-tick';
+        tick.style.transform = `rotate(${-140 + i * (280 / 28)}deg) translateY(-65px)`;
+        $('wheelTicks').appendChild(tick);
+      }
+
+      function setTemperature(value) {
+        temperature = Math.max(10, Math.min(45, Number(value)));
+        sensorModeUntil = Date.now() + 1800;
+        maximum = Math.max(maximum, temperature); minimum = Math.min(minimum, temperature);
+        updateDisplay(); drawChart();
+      }
 
       function updateDisplay() {
-        tempEl.textContent = format(temperature);
-        $('manualValue').textContent = format(temperature);
-        $('thresholdSummary').textContent = `${format(threshold)} °C`;
-        $('lastUpdate').textContent = timeString();
-        $('maxTemp').textContent = format(maximum);
-        $('minTemp').textContent = format(minimum);
-        const normalized = Math.max(0, Math.min(1, (temperature - 10) / 35));
-        $('gaugeMarker').style.left = `${normalized * 100}%`;
-        $('mercuryLevel').style.height = `${Math.max(4, normalized * 100)}%`;
-        manual.value = temperature;
+        $('temperature').textContent = format(temperature);
+        $('manualValue').textContent = format(temperature); $('wheelValue').textContent = `${format(temperature)}°`;
+        $('thresholdSummary').textContent = `${format(threshold)} °C`; $('lastUpdate').textContent = timeString();
+        $('maxTemp').textContent = format(maximum); $('minTemp').textContent = format(minimum);
+        const normalized = (temperature - 10) / 35;
+        $('gaugeMarker').style.left = `${normalized * 100}%`; $('mercuryLevel').style.height = `${Math.max(4, normalized * 100)}%`;
+        const angle = -140 + normalized * 280;
+        $('wheelIndicator').style.transform = `translate(-50%,-100%) rotate(${angle}deg)`;
+        wheel.setAttribute('aria-valuenow', format(temperature));
         updateCoolingAndAlert();
       }
 
       function updateCoolingAndAlert() {
         const cooling = temperature > threshold;
-        $('coolingRow').classList.toggle('cooling-on', cooling);
-        $('coolingStatus').textContent = cooling ? 'Activo' : 'En espera';
+        $('coolingRow').classList.toggle('cooling-on', cooling); $('coolingStatus').textContent = cooling ? 'Activo' : 'En espera';
         $('coolingDescription').textContent = cooling ? 'Extrayendo calor del entorno' : 'En espera · sistema preparado';
-        const banner = $('alertBanner');
-        const title = $('alertTitle');
-        const message = $('alertMessage');
-        banner.classList.remove('warning', 'danger');
-        if (temperature >= threshold + 5) {
-          banner.classList.add('danger'); $('alertIcon').textContent = '!';
-          title.textContent = 'Temperatura crítica';
-          message.textContent = `Lectura ${format(temperature)} °C: muy por encima del umbral. Refrigeración al máximo.`;
-        } else if (cooling) {
-          banner.classList.add('warning'); $('alertIcon').textContent = '↘';
-          title.textContent = 'Refrigeración activada';
-          message.textContent = `La temperatura superó el umbral de ${format(threshold)} °C. El sistema está enfriando.`;
-        } else {
-          $('alertIcon').textContent = '✓'; title.textContent = 'Todo en orden';
-          message.textContent = 'La temperatura se encuentra dentro del rango configurado.';
-        }
+        const banner = $('alertBanner'); banner.classList.remove('warning','danger');
+        if (temperature >= threshold + 5) { banner.classList.add('danger'); $('alertIcon').textContent='!'; $('alertTitle').textContent='Temperatura crítica'; $('alertMessage').textContent=`Lectura ${format(temperature)} °C: muy por encima del umbral. Refrigeración al máximo.`; }
+        else if (cooling) { banner.classList.add('warning'); $('alertIcon').textContent='↘'; $('alertTitle').textContent='Refrigeración activada'; $('alertMessage').textContent=`La temperatura superó el umbral de ${format(threshold)} °C. El sistema está enfriando.`; }
+        else { $('alertIcon').textContent='✓'; $('alertTitle').textContent='Todo en orden'; $('alertMessage').textContent='La temperatura se encuentra dentro del rango configurado.'; }
       }
+
+      function wheelValueFromEvent(event) {
+        const rect = wheel.getBoundingClientRect(); const cx = rect.left + rect.width/2, cy = rect.top + rect.height/2;
+        let angle = Math.atan2(event.clientY-cy, event.clientX-cx) * 180/Math.PI + 90;
+        angle = Math.max(-140, Math.min(140, angle));
+        return 10 + ((angle + 140) / 280) * 35;
+      }
+
+      wheel.addEventListener('pointerdown', event => { dragging=true; wheel.setPointerCapture(event.pointerId); setTemperature(wheelValueFromEvent(event)); });
+      wheel.addEventListener('pointermove', event => { if (dragging) setTemperature(wheelValueFromEvent(event)); });
+      wheel.addEventListener('pointerup', () => { dragging=false; });
+      wheel.addEventListener('pointercancel', () => { dragging=false; });
+      wheel.addEventListener('keydown', event => {
+        if (event.key === 'ArrowUp' || event.key === 'ArrowRight') { event.prevent; setTemperature(temperature + (event.shiftKey ? 1 : .1)); }
+        if (event.key === 'ArrowDown' || event.key === 'ArrowLeft') { event.prevent; setTemperature(temperature - (event.shiftKey ? 1 : .1)); }
+      });
+
+      thresholdInput.addEventListener('input', () => { const v=Number(thresholdInput.value); if(Number.isFinite(v)){threshold=Math.max(18,Math.min(40,v));updateDisplay();drawChart();} });
+      thresholdInput.addEventListener('change', () => { threshold=Math.max(18,Math.min(40,Number(thresholdInput.value)||28.5));thresholdInput.value=threshold;updateDisplay();drawChart(); });
 
       function drawChart() {
-        const rect = canvas.getBoundingClientRect();
-        if (!rect.width || !rect.height) return;
-        const dpr = window.devicePixelRatio || 1;
-        canvas.width = Math.round(rect.width * dpr); canvas.height = Math.round(rect.height * dpr);
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        const w = rect.width, h = rect.height;
-        const pad = { left: 30, right: 8, top: 9, bottom: 20 };
-        const plotW = w - pad.left - pad.right, plotH = h - pad.top - pad.bottom;
-        const y = (v) => pad.top + (45 - v) / 35 * plotH;
-        ctx.clearRect(0, 0, w, h); ctx.font = '9px system-ui, sans-serif'; ctx.textBaseline = 'middle';
-        [10, 20, 30, 40].forEach((value) => {
-          const yy = y(value); ctx.strokeStyle = 'rgba(165,190,225,.09)'; ctx.lineWidth = 1;
-          ctx.beginPath(); ctx.moveTo(pad.left, yy); ctx.lineTo(w - pad.right, yy); ctx.stroke();
-          ctx.fillStyle = '#71819a'; ctx.textAlign = 'right'; ctx.fillText(`${value}°`, pad.left - 7, yy);
-        });
-        const thresholdY = y(threshold);
-        ctx.strokeStyle = 'rgba(255,191,105,.8)'; ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(pad.left, thresholdY); ctx.lineTo(w - pad.right, thresholdY); ctx.stroke(); ctx.setLineDash([]);
-        if (!history.length) return;
-        const points = history.map((value, index) => ({ x: pad.left + (history.length === 1 ? plotW : index / (MAX_POINTS - 1) * plotW), y: y(value) }));
-        if (points.length > 1) {
-          const gradient = ctx.createLinearGradient(0, pad.top, 0, h - pad.bottom);
-          gradient.addColorStop(0, 'rgba(84,214,223,.2)'); gradient.addColorStop(1, 'rgba(84,214,223,0)');
-          ctx.beginPath(); ctx.moveTo(points[0].x, points[0].y); points.slice(1).forEach(p => ctx.lineTo(p.x, p.y));
-          ctx.lineTo(points[points.length - 1].x, h - pad.bottom); ctx.lineTo(points[0].x, h - pad.bottom); ctx.closePath(); ctx.fillStyle = gradient; ctx.fill();
-        }
-        ctx.beginPath(); points.forEach((p, index) => index ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y));
-        ctx.strokeStyle = '#54d6df'; ctx.lineWidth = 2; ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.stroke();
-        const last = points[points.length - 1]; ctx.beginPath(); ctx.arc(last.x, last.y, 3.5, 0, Math.PI * 2); ctx.fillStyle = '#d9ffff'; ctx.fill();
+        const rect=canvas.getBoundingClientRect(); if(!rect.width||!rect.height)return;
+        const dpr=window.devicePixelRatio||1; canvas.width=rect.width*dpr; canvas.height=rect.height*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+        const w=rect.width,h=rect.height,pad={left:30,right:8,top:9,bottom:20},plotH=h-pad.top-pad.bottom;
+        const y=v=>pad.top+(45-v)/35*plotH; ctx.clearRect(0,0,w,h); ctx.font='9px system-ui';ctx.textBaseline='middle';
+        [10,20,30,40].forEach(v=>{const yy=y(v);ctx.strokeStyle='rgba(165,190,225,.09)';ctx.beginPath();ctx.moveTo(pad.left,yy);ctx.lineTo(w-pad.right,yy);ctx.stroke();ctx.fillStyle='#71819a';ctx.textAlign='right';ctx.fillText(`${v}°`,pad.left-7,yy);});
+        const ty=y(threshold);ctx.strokeStyle='rgba(255,191,105,.8)';ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(pad.left,ty);ctx.lineTo(w-pad.right,ty);ctx.stroke();ctx.setLineDash([]);
+        if(!history.length)return;const plotW=w-pad.left-pad.right;
+        const points=history.map((v,i)=>({x:pad.left+(history.length===1?plotW:i/(MAX_POINTS-1)*plotW),y:y(v)}));
+        ctx.beginPath();points.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.strokeStyle='#54d6df';ctx.lineWidth=2;ctx.stroke();
+        const last=points[points.length-1];ctx.beginPath();ctx.arc(last.x,last.y,3.5,0,Math.PI*2);ctx.fillStyle='#d9ffff';ctx.fill();
       }
 
-      function tick() {
-        const now = Date.now();
-        const elapsed = Math.min((now - lastTick) / 1000, 3); lastTick = now;
-        if (now > sensorModeUntil) {
-          const ambientDrift = (AMBIENT - temperature) * 0.012;
-          const smallVariation = (Math.random() - 0.5) * 0.16;
-          const coolingEffect = temperature > threshold ? Math.min(0.9, 0.22 + (temperature - threshold) * 0.08) : 0;
-          temperature = Math.max(10, Math.min(45, temperature + (ambientDrift + smallVariation - coolingEffect) * elapsed));
-        }
-        maximum = Math.max(maximum, temperature); minimum = Math.min(minimum, temperature);
-        history.push(temperature); if (history.length > MAX_POINTS) history.shift();
-        const seconds = Math.floor((now - startedAt) / 1000);
-        $('uptime').textContent = `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
-        updateDisplay(); drawChart();
-      }
+      function tick() { const now=Date.now(),elapsed=Math.min((now-lastTick)/1000,3);lastTick=now;if(now>sensorModeUntil){const drift=(AMBIENT-temperature)*.012,variation=(Math.random()-.5)*.16,cooling=temperature>threshold?Math.min(.9,.22+(temperature-threshold)*.08):0;temperature=Math.max(10,Math.min(45,temperature+(drift+variation-cooling)*elapsed));}maximum=Math.max(maximum,temperature);minimum=Math.min(minimum,temperature);history.push(temperature);if(history.length>MAX_POINTS)history.shift();const seconds=Math.floor((now-startedAt)/1000);$('uptime').textContent=`${String(Math.floor(seconds/60)).padStart(2,'0')}:${String(seconds%60).padStart(2,'0')}`;updateDisplay();drawChart(); }
 
-      manual.addEventListener('input', () => {
-        temperature = Number(manual.value); sensorModeUntil = Date.now() + 1800;
-        maximum = Math.max(maximum, temperature); minimum = Math.min(minimum, temperature);
-        updateDisplay(); drawChart();
-      });
-      thresholdInput.addEventListener('input', () => {
-        const value = Number(thresholdInput.value);
-        if (Number.isFinite(value)) { threshold = Math.max(18, Math.min(40, value)); $('thresholdSummary').textContent = `${format(threshold)} °C`; updateCoolingAndAlert(); drawChart(); }
-      });
-      thresholdInput.addEventListener('change', () => {
-        threshold = Math.max(18, Math.min(40, Number(thresholdInput.value) || 28.5));
-        thresholdInput.value = threshold; updateCoolingAndAlert(); drawChart();
-      });
-      window.addEventListener('resize', drawChart);
-      history.push(temperature); updateDisplay(); drawChart(); window.setInterval(tick, 1000);
+      window.addEventListener('resize',drawChart);history.push(temperature);updateDisplay();drawChart();setInterval(tick,1000);
     })();
   </script>
 </body>
